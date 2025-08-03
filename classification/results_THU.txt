@@ -1,0 +1,4 @@
+
+2025-07-30 23:48:08.078997
+Train:Parameter setting for EmT on THU:
+0)ROOT:D:\python\EmT\classification;1)dataset:THU;2)data_path:D:\范烜祥\科研\脑电\数据\Data\sub000;3)subjects:80;4)data_exist:True;5)num_class:2;6)label_type:V;7)segment:20;8)overlap:0.8;9)sub_segment:2;10)sub_overlap:0.75;11)sampling_rate:250;12)num_channel:32;13)num_time:512;14)num_feature:7;15)data_format:rPSD;16)split:1;17)sub_split:1;18)extract_feature:1;19)random_seed:2022;20)max_epoch:30;21)batch_size:64;22)learning_rate:0.0003;23)step_size:5;24)dropout:0.25;25)alpha:0.1;26)LS:1;27)LS_rate:0.1;28)save_path:D:\python\EmT\classification\save;29)load_path:D:\python\EmT\classification\save\candidate.pth;30)gpu:0;31)save_model:1;32)model:EmT;33)graph_type:BL;34)layers_graph:[1, 2];35)layers_transformer:4;36)num_adj:2;37)hidden_graph:32;38)num_head:16;39)dim_head:32;40)graph2token:Linear;41)encoder_type:Cheby;42)K:3;43)reproduce:0;

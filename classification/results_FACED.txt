@@ -1,0 +1,4 @@
+
+2025-07-31 00:23:57.525388
+Train:Parameter setting for EmT on FACED:
+0)ROOT:D:\python\EmT\classification;1)dataset:FACED;2)data_path:D:\范烜祥\科研\脑电\数据;3)subjects:123;4)data_exist:False;5)fold_to_run:10;6)num_class:2;7)label_type:V;8)segment:20;9)overlap:0.8;10)sub_segment:4;11)sub_overlap:0.75;12)sampling_rate:250;13)num_channel:32;14)num_time:5000;15)num_feature:7;16)data_format:rPSD;17)split:1;18)sub_split:1;19)extract_feature:1;20)random_seed:2022;21)max_epoch:30;22)patient:10;23)patient_cmb:2;24)max_epoch_cmb:50;25)batch_size:64;26)learning_rate:0.0003;27)step_size:5;28)dropout:0.25;29)alpha:0.4;30)LS:1;31)LS_rate:0.1;32)save_path:D:\python\EmT\classification\save;33)load_path:D:\python\EmT\classification\save\candidate.pth;34)gpu:0;35)save_model:1;36)model:EmT;37)graph_type:BL;38)layers_graph:[1, 2];39)layers_transformer:4;40)num_adj:2;41)hidden_graph:32;42)num_head:16;43)dim_head:32;44)graph2token:Linear;45)encoder_type:Cheby;46)K:3;47)reproduce:0;
